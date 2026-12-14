@@ -7,6 +7,12 @@ on:
   pull_request:
     branches: [main]
 
+permissions:
+  contents: read
+  # reviewdog reports actionlint findings as a check run on the pull request.
+  checks: write
+  pull-requests: read
+
 jobs:
   yaml-lint:
     runs-on: ubuntu-latest
